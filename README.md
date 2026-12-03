@@ -266,11 +266,11 @@ Consistency > perfection
 ## 📝 Latest Articles
 
 <!-- BLOG-POST-LIST:START -->
+- [Beyond Writing Code: The Engineering Decisions That Make Software Reliable](https://billyokeyo.dev/posts/beyond-writing-code/)
 - [Web Performance Explained: Understanding Core Web Vitals](https://billyokeyo.dev/posts/web-performance/)
 - [Web Accessibility Explained: Building Interfaces Everyone Can Use](https://billyokeyo.dev/posts/web-accessibility/)
 - [Code Splitting and Lazy Loading Explained: Shipping Less JavaScript](https://billyokeyo.dev/posts/code-splitting-and-lazy-loading/)
 - [Frontend Caching Explained: Making Applications Fast Without Serving Stale Data](https://billyokeyo.dev/posts/frontend-caching-explained/)
-- [Optimistic UI Explained: Making Applications Feel Instant](https://billyokeyo.dev/posts/optimistic-ui-explained/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
